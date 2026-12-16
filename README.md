@@ -76,6 +76,9 @@
 ###
 
 <div align="center">
+  <a href="https://t.me/Sepehr_Tavakkoli" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram?style=for-the-badge&logo=telegram&logoColor=white" height="30" alt="telegram logo" />
+  </a>
   <a href="https://instagram.com/yourprofile" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30" alt="instagram logo" />
   </a>
